@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed.
+Approved
 
 ## Context
 
@@ -10,7 +10,7 @@ With the redesign of the site, there is a good opportunity to reevaluate the use
 
 ## Decision
 
-Re-work the site using Gatsby and TypeScript where possible
+Re-work the site using Gatsby and TypeScript
 
 ## Consequences
 
