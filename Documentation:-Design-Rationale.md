@@ -2,8 +2,9 @@
 * MVP design delivered, yippie hooray wahoo
 
 ## Design Problem
-### Update the dds.mil design so it's
-* mobile friendly / mobile first approach
+### Update the old (pre 2020) dds.mil design so it's:
+* modern looking
+* mobile friendly / mobile first
 * uses [USWDS design system](https://designsystem.digital.gov/)
 * is compliant with [accessibility standards](https://accessibility.digital.gov/)
 * provides a solid foundation that is scalable
