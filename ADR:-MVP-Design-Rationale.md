@@ -18,5 +18,12 @@
 * by design for MVP, lacking any DDS branding aside from logo, we'll address in a future version once we get the foundation in place
 
 ## Consequences
+### Pros
+* Will be scalable
+* Adheres to gov't wide design standards
+* Support mobile first
+* Provides a solid foundation to improve upon
+
+### Cons
 * looks very gov't, but that's the deal right?!?!?
 * lacking "DDS" flair/personality but -- that is by design and intend to elevate the visual/brand in future versions
